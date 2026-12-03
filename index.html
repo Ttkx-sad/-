@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>冬冬猫别偷懒了</title>
+<meta name="theme-color" content="#1b1035">
+<meta name="description" content="冬冬猫别偷懒了——打开就是超大字体的一句话，点一下换一句催你别摸鱼。简单的单页提醒网站，适合设为浏览器主页。">
+<meta name="keywords" content="冬冬猫,别偷懒了,摸鱼,催我,专注,提醒,单页网站">
+<meta property="og:type" content="website">
+<meta property="og:title" content="冬冬猫别偷懒了">
+<meta property="og:description" content="打开就是超大字体：冬冬猫别偷懒了。点一下换句话催你。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "冬冬猫别偷懒了",
+  "description": "打开就是超大字体的一句话，点一下换一句催你别摸鱼。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+  :root{
+    --bg1:#1b1035; --bg2:#3a1b5c; --bg3:#6b2c6b;
+    --pink:#ffb3d1; --yellow:#ffe066; --mint:#9ff5d8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    background:radial-gradient(circle at 30% 20%, var(--bg3), var(--bg2) 45%, var(--bg1) 85%) fixed;
+    color:#fff; overflow:hidden;
+    min-height:100dvh;
+    user-select:none; cursor:pointer;
+  }
+
+  /* 背景飘浮的小爪印 */
+  .paw{
+    position:fixed; font-size:22px; opacity:.10; pointer-events:none;
+    animation:float linear infinite;
+  }
+  @keyframes float{
+    0%{transform:translateY(0) rotate(0deg)}
+    100%{transform:translateY(-120vh) rotate(40deg)}
+  }
+
+  .stage{position:relative; min-height:100dvh; width:100%;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding:5vw;}
+
+  .kicker{
+    font-size:clamp(14px, 2.2vw, 20px);
+    letter-spacing:.5em; text-indent:.5em;
+    color:var(--mint); opacity:.85; margin-bottom:clamp(18px,3vw,34px);
+    animation:breathe 3.2s ease-in-out infinite;
+  }
+  @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+
+  h1{
+    font-size:clamp(54px, 13.5vw, 188px);
+    line-height:.98;
+    font-weight:900;
+    letter-spacing:.02em;
+    color:var(--yellow);
+    text-shadow:
+      0 0 0 #1b1035,
+      6px 6px 0 #1b1035,
+      -4px -4px 0 #1b1035,
+      0 18px 60px rgba(255,224,102,.35);
+    animation:pop .9s cubic-bezier(.2,1.6,.4,1) both;
+  }
+  h1 .line{display:block}
+  h1 .accent{color:var(--pink)}
+
+  @keyframes pop{
+    0%{transform:scale(.62) rotate(-3deg); filter:blur(3px)}
+    65%{transform:scale(1.05) rotate(1deg); filter:blur(0)}
+    100%{transform:scale(1) rotate(0)}
+  }
+
+  .shake{animation:shake .55s cubic-bezier(.36,.07,.19,.97) both}
+  @keyframes shake{
+    10%,90%{transform:translateX(-4px) rotate(-.6deg)}
+    20%,80%{transform:translateX(7px) rotate(.8deg)}
+    30%,50%,70%{transform:translateX(-12px) rotate(-1deg)}
+    40%,60%{transform:translateX(12px) rotate(1deg)}
+  }
+
+  .sub{
+    margin-top:clamp(22px,3.4vw,42px);
+    font-size:clamp(16px, 2.6vw, 26px);
+    color:rgba(255,255,255,.78);
+    line-height:1.7;
+  }
+  .sub b{color:var(--pink)}
+
+  .hint{
+    margin-top:clamp(28px,4vw,52px);
+    font-size:clamp(13px,1.8vw,16px);
+    color:rgba(255,255,255,.42);
+    letter-spacing:.1em;
+  }
+
+  /* 小猫 */
+  .cat{
+    font-size:clamp(48px, 9vw, 110px);
+    display:block; margin-bottom:clamp(10px,2vw,20px);
+    animation:wiggle 2.4s ease-in-out infinite;
+  }
+  @keyframes wiggle{
+    0%,100%{transform:rotate(-4deg) translateY(0)}
+    50%{transform:rotate(4deg) translateY(-8px)}
+  }
+
+  .seo{
+    margin-top:clamp(40px,6vw,80px); max-width:640px; margin-left:auto; margin-right:auto;
+    text-align:left; color:rgba(255,255,255,.55); font-size:clamp(13px,1.6vw,15px);
+    line-height:1.9; border-top:1px solid rgba(255,255,255,.12); padding:26px 5vw 90px;
+  }
+  .seo h2{font-size:clamp(15px,1.8vw,17px); color:rgba(255,255,255,.75); margin-bottom:10px; font-weight:600}
+  .seo p{margin-bottom:10px}
+  .about{
+    position:fixed; right:18px; bottom:16px; z-index:9;
+    font-size:12px; letter-spacing:.1em;
+    color:rgba(255,255,255,.32); text-decoration:none;
+    border:1px solid rgba(255,255,255,.16); border-radius:999px;
+    padding:5px 12px; backdrop-filter:blur(4px);
+    transition:.2s;
+  }
+  .about:hover{color:rgba(255,255,255,.8); border-color:rgba(255,255,255,.4)}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<main class="stage" id="hero">
+  <span class="cat" id="cat">🐱</span>
+  <div class="kicker">DONGDONG CAT</div>
+  <h1 id="title">
+    <span class="line">冬冬猫</span>
+    <span class="line accent">别偷懒了</span>
+  </h1>
+  <p class="sub">再摸鱼，鱼都要被你摸秃了 🐟</p>
+  <p class="hint">点一下光标 / 屏幕，换句话催你</p>
+  <a class="about" href="about.html" title="关于本站">关于</a>
+</main>
+
+<script>
+  // 支持 ?t=自定义文字  （换行用 | ）
+  const params = new URLSearchParams(location.search);
+  const custom = params.get('t');
+  if (custom) {
+    document.getElementById('title').innerHTML =
+      custom.split('|').map((s, i) =>
+        `<span class="line${i ? ' accent' : ''}">${s}</span>`).join('');
+    document.title = custom.split('|').join(' ');
+  }
+
+  const lines = [
+    '再摸鱼，鱼都要被你摸秃了 🐟',
+    '今天的事，今天做完 ✅',
+    '别刷了，你心里清楚该干嘛 👀',
+    '起来动一下，腰会谢谢你 🧘',
+    '先做五分钟，剩下就顺了 ⏱️',
+    '你已经在偷懒了，我知道 😼',
+    '干完这活，就能安心躺了 🛋️',
+    '猫都在盯着你 👁️👁️'
+  ];
+  const cats = ['🐱','😼','🙀','😾','🐈','🙃','😤','🐟'];
+  const sub = document.querySelector('.sub');
+  const title = document.getElementById('title');
+  const cat = document.getElementById('cat');
+  let i = 0;
+
+  function next(){
+    i = (i + 1) % lines.length;
+    sub.textContent = lines[i];
+    cat.textContent = cats[i % cats.length];
+    title.classList.remove('shake');
+    void title.offsetWidth;   // 触发重排，重放动画
+    title.classList.add('shake');
+  }
+
+  document.body.addEventListener('click', next);
+  document.body.addEventListener('touchend', e => { e.preventDefault(); next(); }, {passive:false});
+
+  // 背景爪印
+  const pawChars = ['🐾','🐾','✳','✦'];
+  for (let k = 0; k < 14; k++) {
+    const s = document.createElement('span');
+    s.className = 'paw';
+    s.textContent = pawChars[k % pawChars.length];
+    s.style.left = Math.random() * 100 + 'vw';
+    s.style.bottom = '-10vh';
+    s.style.fontSize = (14 + Math.random() * 26) + 'px';
+    s.style.animationDuration = (14 + Math.random() * 16) + 's';
+    s.style.animationDelay = (-Math.random() * 20) + 's';
+    document.body.appendChild(s);
+  }
+</script>
+</body>
+</html>
